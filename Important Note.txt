@@ -1,0 +1,1 @@
+Make sure when you pass the URL in swageer at that time the file object Send Empty value check box should be disable
